@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwadi University Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .sidebar {
+      height: 1050px;
+      position: sticky;
+      /* border-bottom-left-radius:20px ; */
+      border-bottom-right-radius:5px ;
+      top: 0;
+      background-color: #fff;
+      border-right: 1px solid #e5e3e7;
+    }
+
+    .main-content {
+      padding: 2rem;
+    }
+
+    .sidebar .nav-link {
+      color: #333;
+      border-radius: 0.25rem;
+      margin: 0.25rem 0;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+
+    .sidebar .nav-link .fa-fw {
+      margin-right: 10px;
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+    }
+
+    .stat-card {
+      border: none;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="navbar navbar-expand-md navbar-light bg-light shadow-sm px-3 sticky-top">
+    <a href="#" class="navbar-brand fw-bold text-primary">
+      <i class="fas fa-university"></i>
+      Marwadi University
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <nav class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Admissions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container-fluid">
+    <div class="row">
+      <nav class="col-md-3 col-lg-2 d-md-block sidebar collapse bg-white p-3">
+        <h5 class="text-muted mb-3">Navigation</h5>
+        <ul class="nav flex-column nav-pills">
+          <li class="nav-item"><a href="#" class="nav-link active"><i class="fas fa-home fa-fw"></i>Home</a></li>
+          <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-briefcase fa-fw"></i>Placement</a></li>
+          <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-users fa-fw"></i>Recruitment</a></li>
+          <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-chalkboard-teacher fa-fw"></i>Faculty</a>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-info-circle fa-fw"></i>About</a></li>
+          <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-cog fa-fw"></i>Settings</a></li>
+        </ul>
+      </nav>
+
+      <main class="col-md-9 ms-sm-auto col-lg-10 main-content">
+        <h1 class="h2 mb-4">Dashboard Overview</h1>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-6 col-xl-3">
+            <div class="card stat-card bg-primary text-white">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div>
+                  <h5 class="card-titl 
+                  e">Student Enrollment</h5>
+                  <p class="h2">2,543</p>
+                </div>
+                <i class="fas fa-user-graduate card-icon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="card stat-card bg-success text-white">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div>
+                  <h5 class="card-title">Courses Offered</h5>
+                  <p class="h2">128</p>
+                </div>
+                <i class="fas fa-book-open card-icon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="card stat-card bg-warning text-dark">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div>
+                  <h5 class="card-title">Faculty Members</h5>
+                  <p class="h2">150</p>
+                </div>
+                <i class="fas fa-chalkboard-teacher card-icon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <div class="card stat-card bg-danger text-white">
+              <div class="card-body d-flex align-items-center justify-content-between">
+                <div>
+                  <h5 class="card-title">Upcoming Events</h5>
+                  <p class="h2">5</p>
+                </div>
+                <i class="fas fa-calendar-alt card-icon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="h4 mb-3">University Components</h2>
+        <div class="accordion" id="accordionExample">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo">
+                University Departments
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-xl-4 mb-3">
+                    <div class="card h-100">
+                      <img src="working-6602781_1280.png" class="card-img-top" alt="Engineering Department">
+                      <div class="card-body">
+                        <h5 class="card-title">School of Engineering</h5>
+                        <p class="card-text">Explore our innovative engineering programs and state-of-the-art labs.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 mb-3">
+                    <div class="card h-100">
+                      <img src="boy-5731001_1280.jpg" class="card-img-top" alt="Business Department">
+                      <div class="card-body">
+                        <h5 class="card-title">School of Business</h5>
+                        <p class="card-text">Join the next generation of business leaders and entrepreneurs.</p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 mb-3">
+                    <div class="card h-100">
+                      <img src="working-6808233_1280.png" class="card-img-top" alt="Arts Department">
+                      <div class="card-body">
+                        <h5 class="card-title">School of Arts & Sciences</h5>
+                        <p class="card-text">Discover your passion in humanities, social sciences, and natural sciences.
+                        </p>
+                        <a href="#" class="btn btn-primary">Learn More</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSlider">
+                Campus Gallery
+              </button>
+            </h2>
+            <div id="collapseSlider" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div id="carouselExampleSlide" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1000">
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                      <img src="working-6808233_1280.png" class="d-block w-100" alt="Campus Image 1">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="boy-5731001_1280.jpg" class="d-block w-100" alt="Campus Image 2">
+                    </div>
+                    <div class="carousel-item">
+                      <img src="working-6602781_1280.png" class="d-block w-100" alt="Campus Image 3">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree">
+                Student Admission
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#admissionModal">
+                  Add New Student
+                </button>
+                <div class="modal fade" id="admissionModal" tabindex="-1" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <form>
+                        <div class="modal-header">
+                          <h5 class="modal-title">New Student Admission</h5>
+                          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                          <div class="mb-3">
+                            <label for="studentName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="studentName" required>
+                          </div>
+                          <div class="mb-3">
+                            <label for="studentEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="studentEmail" required>
+                          </div>
+                          <div class="mb-3">
+                            <label for="studentCourse" class="form-label">Select Course</label>
+                            <select class="form-select" id="studentCourse">
+                              <option selected>Choose...</option>
+                              <option value="1">B.Tech in Computer Science</option>
+                              <option value="2">MBA</option>
+                              <option value="3">B.A. in History</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="modal-footer">
+                          <button type="submit" class="btn btn-primary">Admit Student</button>
+                          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFour">
+                Faculty Directory
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div class="table-responsive">
+                  <table class="table table-striped table-hover">
+                    <thead>
+                      <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>1</td>
+                        <td>Dr. PQR</td>
+                        <td>pqr@university.edu</td>
+                        <td>Web Technology</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                      </tr>
+                      <tr>
+                        <td>2</td>
+                        <td>Dr. XYZ </td>
+                        <td>xyz@university.edu</td>
+                        <td>Advance Java Technology</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                      </tr>
+                      <tr>
+                        <td>3</td>
+                        <td>Dr. ABC</td>
+                        <td>abc@university.edu</td>
+                        <td>Mathematics</td>
+                        <td><span class="badge bg-warning text-dark">Inactive</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseFive">
+                Upcoming University Events
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul class="list-group">
+                  <li class="list-group-item d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="my-0">Garbha Night</h6>
+                      <small class="text-muted">Engineering Department</small>
+                    </div>
+                    <span class="badge bg-primary rounded-pill">Sept 18</span>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="my-0">Chhat Puja Celebration</h6>
+                      <small class="text-muted">Student Club</small>
+                    </div>
+                    <span class="badge bg-primary rounded-pill">Oct 7</span>
+                  </li>
+                  <li class="list-group-item d-flex justify-content-between align-items-center">
+                    <div>
+                      <h6 class="my-0">Fall Semester Examinations</h6>
+                      <small class="text-muted">All Departments</small>
+                    </div>
+                    <span class="badge bg-danger rounded-pill">1st Week dec</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSeven">
+                Quick Links
+              </button>
+            </h2>
+            <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <a href="#" class="btn btn-outline-primary me-2 mb-2"><i class="fas fa-user-circle me-1"></i> Student
+                  Portal</a>
+                <a href="#" class="btn btn-outline-secondary me-2 mb-2"><i class="fas fa-book me-1"></i> Library
+                  Catalog</a>
+                <a href="#" class="btn btn-outline-success me-2 mb-2"><i class="fas fa-edit me-1"></i> Course
+                  Registration</a>
+                <a href="#" class="btn btn-outline-info me-2 mb-2"><i class="fas fa-map-marked-alt me-1"></i> Campus
+                  Map</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseSkills">
+                Skill Progress
+              </button>
+            </h2>
+            <div id="collapseSkills" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <h6>HTML</h6>
+                <div class="progress mb-3" role="progressbar" aria-label="HTML progress" aria-valuenow="80"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 80%">80%</div>
+                </div>
+                <h6>CSS</h6>
+                <div class="progress mb-3" role="progressbar" aria-label="CSS progress" aria-valuenow="50"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 50%">50%</div>
+                </div>
+                <h6>JavaScript</h6>
+                <div class="progress mb-3" role="progressbar" aria-label="JavaScript progress" aria-valuenow="70"
+                  aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 70%">70%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
